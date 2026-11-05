@@ -22,16 +22,20 @@ def load(path):
     out = []
     for r in csv.DictReader(open(path)):
         d, m, y = map(int, r['Date'].split('/'))
+        sh = r['HST'].strip() != '' and r['AST'].strip() != ''   # shots not published yet -> goals only
         out.append({'date':date(y,m,d), 'home':NAMES[r['HomeTeam']], 'away':NAMES[r['AwayTeam']],
-                    'hg':int(r['FTHG']), 'ag':int(r['FTAG']), 'hst':int(r['HST']), 'ast':int(r['AST'])})
+                    'hg':int(r['FTHG']), 'ag':int(r['FTAG']),
+                    'hst':int(r['HST']) if sh else None, 'ast':int(r['AST']) if sh else None})
     return out
 
 def fit(matches, teams, asof, goal_w=0.5, half_life=60.0, ridge=2.0):
     idx = {t:i for i,t in enumerate(teams)}; n = len(teams)
-    conv = sum(m['hg']+m['ag'] for m in matches) / max(1, sum(m['hst']+m['ast'] for m in matches))
+    withs = [m for m in matches if m['hst'] is not None]
+    conv = sum(m['hg']+m['ag'] for m in withs) / max(1, sum(m['hst']+m['ast'] for m in withs))
     H = np.array([idx[m['home']] for m in matches]); A = np.array([idx[m['away']] for m in matches])
-    yh = np.array([goal_w*m['hg'] + (1-goal_w)*conv*m['hst'] for m in matches])
-    ya = np.array([goal_w*m['ag'] + (1-goal_w)*conv*m['ast'] for m in matches])
+    perf_g = lambda g, st: g if st is None else goal_w*g + (1-goal_w)*conv*st
+    yh = np.array([perf_g(m['hg'], m['hst']) for m in matches])
+    ya = np.array([perf_g(m['ag'], m['ast']) for m in matches])
     w = np.array([0.5 ** ((asof - m['date']).days / half_life) for m in matches])
     def nll(x):
         mu, hm = x[0], x[1]; att = x[2:2+n]; de = x[2+n:]

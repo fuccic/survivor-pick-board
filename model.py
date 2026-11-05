@@ -29,19 +29,24 @@ ALIAS = {'Arsenal FC':'Arsenal','Aston Villa FC':'Villa','AFC Bournemouth':'Bour
          'Nottingham Forest FC':'Forest','Sunderland AFC':'Sunderland','Tottenham Hotspur FC':'Spurs'}
 
 # ---- pool state ----
-USED = ['Arsenal','Coventry','Man City','Chelsea','Everton','Man Utd','Spurs','Brentford']
+USED = ['Arsenal','Coventry','Man City','Chelsea','Everton','Man Utd','Spurs','Brentford','Villa']
 LIVES = 2
-CUR, LAST = 9, 19
+CUR, LAST = 10, 19
 HISTORY = [
     {'round':'1–5','team':'Arsenal, Coventry, Man City, Chelsea, Everton','result':'Coventry lost — 1 life gone','lives':2},
     {'round':6,'team':'Man Utd','opp':'Spurs','home':True,'score':'1–1','result':'D','lives':2},
     {'round':7,'team':'Spurs','opp':'Coventry','home':True,'score':'3–1','result':'W','lives':2},
     {'round':8,'team':'Brentford','opp':'Hull','home':False,'score':'1–1','result':'D','lives':2},
+    {'round':9,'team':'Villa','opp':'Fulham','home':True,'score':'1–1','result':'D','lives':2},
 ]
 
 # ---- prices ----
 def frac(*v):
     p = np.array([1/(float(F(x))+1) for x in v]); return p/p.sum()
+def dec(*v):
+    p = np.array([1/x for x in v]); return p/p.sum()
+def cents(*v):
+    p = np.array(v, float); return p/p.sum()
 def amer(*v):
     def ip(a): return 100/(a+100) if a > 0 else -a/(-a+100)
     p = np.array([ip(x) for x in v]); return p/p.sum()
@@ -62,8 +67,17 @@ MW9 = {('Chelsea','Man Utd'):amer(-130,300,310),('Man City','Brighton'):amer(-15
        ('Coventry','Sunderland'):amer(205,230,135),('Hull','Ipswich'):amer(160,240,165),
        ('Spurs','Palace'):amer(-189,350,450),('Villa','Fulham'):amer(100,265,250),
        ('Liverpool','Arsenal'):amer(200,255,125),('Newcastle','Everton'):amer(125,260,200)}
+# Round 10: bets.co.za early prices (decimal), 3 Nov; the two closest calls
+# (Palace–Liverpool, Fulham–Newcastle) refreshed 5 Nov from Novig exchange prices
+MW10 = {('Everton','Coventry'):dec(1.72,3.90,4.75),('Leeds','Spurs'):dec(2.55,3.40,2.70),
+        ('Arsenal','Hull'):dec(1.18,8.00,16.00),('Fulham','Newcastle'):cents(47,27,27),
+        ('Forest','Man City'):dec(4.75,4.10,1.68),('Brighton','Brentford'):dec(1.93,3.90,3.60),
+        ('Palace','Liverpool'):cents(18,23,62),('Ipswich','Bournemouth'):dec(3.60,3.75,1.98),
+        ('Sunderland','Chelsea'):dec(3.50,3.60,2.05),('Man Utd','Villa'):dec(2.25,3.70,3.00)}
+NOW = MW10                 # this week's prices
+PRIOR = [MW8, MW9]         # the two rounds before it
 CALIB = {}
-for w, mw in ((0.6, MW7), (0.8, MW8), (1.0, MW9)):
+for w, mw in ((0.6, PRIOR[0]), (0.8, PRIOR[1]), (1.0, NOW)):
     for k, v in mw.items(): CALIB[k] = (v, w)
 
 # Opta preseason projection (Aug 26); teams the article didn't list get the league mean
@@ -107,7 +121,7 @@ AVAIL = [t for t in TEAMS if t not in USED]
 # ---- results model (team performance) ----
 RESULTS = perf.load(sys.argv[3] if len(sys.argv) > 3 else 'results.csv')
 GP_SET = {'goal_w':0.3, 'half_life':120.0, 'ridge':2.0}   # chosen by backtest.py
-ASOF = date(2026, 10, 28)
+ASOF = date(2026, 11, 5)
 GP = perf.fit(RESULTS, TEAMS, ASOF, **GP_SET)
 PG = {}
 for (rd, t), (o, home, _) in FIX.items():
@@ -120,10 +134,10 @@ def blended(R, h, c, home, away, bw):
 
 # How much to trust each model: fit the odds model on rounds 7-8 only, then see which
 # mix best predicts round 9's prices (which neither model has seen).
-_R0, _h0, _c0, _ = fit(calib={k:v for k,v in CALIB.items() if k in MW7 or k in MW8})
+_R0, _h0, _c0, _ = fit(calib={k:v for k,v in CALIB.items() if any(k in mw for mw in PRIOR)})
 BLEND_CHECK = []
 for w in np.arange(0, 1.0001, 0.05):
-    sse = sum(np.sum((np.array(blended(_R0, _h0, _c0, a, b, w)) - p)**2) for (a,b),p in MW9.items())
+    sse = sum(np.sum((np.array(blended(_R0, _h0, _c0, a, b, w)) - p)**2) for (a,b),p in NOW.items())
     BLEND_CHECK.append((float(w), float(np.sqrt(sse/30))))
 BW = min(BLEND_CHECK, key=lambda x: x[1])[0]
 print('blend check (odds-model weight, rms error vs round-9 odds):',
@@ -132,7 +146,7 @@ print('blend check (odds-model weight, rms error vs round-9 odds):',
 def outcome(R, h, c, rd, t):
     o, home, _ = FIX[(rd,t)]
     if rd == CUR:
-        H, D, A = MW9[(t,o) if home else (o,t)]
+        H, D, A = NOW[(t,o) if home else (o,t)]
     else:
         H, D, A = blended(R, h, c, t, o, BW) if home else blended(R, h, c, o, t, BW)
     return (float(H), float(D), float(A)) if home else (float(A), float(D), float(H))  # (win, draw, lose) for t
@@ -218,7 +232,7 @@ for t in AVAIL:
     grid.append({'team':t, 'cells':[{'round':rd, 'opp':FIX[(rd,t)][0], 'home':FIX[(rd,t)][1],
                                       'lose':L[(t,rd)]} for rd in ROUNDS]})
 out = {
-    'updated':'2026-10-28', 'round':CUR, 'lastRound':LAST, 'lives':LIVES, 'livesStart':3,
+    'updated':'2026-11-05', 'round':CUR, 'lastRound':LAST, 'lives':LIVES, 'livesStart':3,
     'entrants':104, 'used':USED, 'available':AVAIL, 'history':HISTORY,
     'rules':['3 lives; a loss costs one','Draws are free','Each team once per half-season (rounds 1–19)'],
     'thisWeek':[{**r,
@@ -241,10 +255,13 @@ out = {
                        for rd in ROUNDS] for t in TEAMS},
         'market':{t:list(outcome(R, h, c, CUR, t)) for t in TEAMS},
     },
-    'sources':[{'title':'Sports betting odds, week 9 (RG.org)','url':'https://rg.org/news/soccer/liverpool-vs-arsenal-chelsea-vs-man-utd-premier-league-week-9-odds-2026'},
+    'sources':[{'title':'Palace v Liverpool odds (Dimers)','url':'https://www.dimers.com/epl/predictions/2026_10_pal_lfc'},
+               {'title':'Round 10 odds (bets.co.za)','url':'https://www.bets.co.za/soccer/english-premier-league/english-premier-league-round-10-odds-20261103-0001/'},
                {'title':'openfootball 2026-27 fixtures','url':'https://github.com/openfootball/football.json'},
                {'title':'Opta preseason projection (SI)','url':'https://www.si.com/soccer/supercomputer-predicts-final-2026-27-premier-league-table-arsenal-perfect-start'},
-               {'title':'Hull 1–1 Brentford (theScore)','url':'https://www.thescore.com/epl/event/98338'}],
+               {'title':'Round 9 results (SuperSport)','url':'https://supersport.com/football/tour/c0ca5665-d9d9-42dc-ad86-a7f48a4da2c6/results'},
+               {'title':'Aston Villa 1–1 Fulham (ESPN)','url':'https://www.espn.com/soccer/report/_/gameId/401879250'},
+               {'title':'Season results and shots (Football-Data)','url':'https://www.football-data.co.uk/englandm.php'}],
 }
 json.dump(out, open(OUT,'w'), indent=1)
 print('fit: h=%.3f c=%.3f resid=%.4f' % (h, c, resid))
