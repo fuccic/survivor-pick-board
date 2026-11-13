@@ -29,15 +29,16 @@ ALIAS = {'Arsenal FC':'Arsenal','Aston Villa FC':'Villa','AFC Bournemouth':'Bour
          'Nottingham Forest FC':'Forest','Sunderland AFC':'Sunderland','Tottenham Hotspur FC':'Spurs'}
 
 # ---- pool state ----
-USED = ['Arsenal','Coventry','Man City','Chelsea','Everton','Man Utd','Spurs','Brentford','Villa']
+USED = ['Arsenal','Coventry','Man City','Chelsea','Everton','Man Utd','Spurs','Brentford','Villa','Fulham']
 LIVES = 2
-CUR, LAST = 10, 19
+CUR, LAST = 11, 19
 HISTORY = [
     {'round':'1–5','team':'Arsenal, Coventry, Man City, Chelsea, Everton','result':'Coventry lost — 1 life gone','lives':2},
     {'round':6,'team':'Man Utd','opp':'Spurs','home':True,'score':'1–1','result':'D','lives':2},
     {'round':7,'team':'Spurs','opp':'Coventry','home':True,'score':'3–1','result':'W','lives':2},
     {'round':8,'team':'Brentford','opp':'Hull','home':False,'score':'1–1','result':'D','lives':2},
     {'round':9,'team':'Villa','opp':'Fulham','home':True,'score':'1–1','result':'D','lives':2},
+    {'round':10,'team':'Fulham','opp':'Newcastle','home':True,'score':'1–1','result':'D','lives':2},
 ]
 
 # ---- prices ----
@@ -74,8 +75,14 @@ MW10 = {('Everton','Coventry'):dec(1.72,3.90,4.75),('Leeds','Spurs'):dec(2.55,3.
         ('Forest','Man City'):dec(4.75,4.10,1.68),('Brighton','Brentford'):dec(1.93,3.90,3.60),
         ('Palace','Liverpool'):cents(18,23,62),('Ipswich','Bournemouth'):dec(3.60,3.75,1.98),
         ('Sunderland','Chelsea'):dec(3.50,3.60,2.05),('Man Utd','Villa'):dec(2.25,3.70,3.00)}
-NOW = MW10                 # this week's prices
-PRIOR = [MW8, MW9]         # the two rounds before it
+# Round 11: bet365 via AceOdds (fractional), 13 Nov
+MW11 = {('Man City','Fulham'):frac('21/50','15/4','11/2'),('Villa','Sunderland'):frac('8/11','27/10','7/2'),
+        ('Bournemouth','Forest'):frac('19/20','5/2','11/4'),('Chelsea','Leeds'):frac('17/20','13/5','29/10'),
+        ('Coventry','Palace'):frac('27/20','5/2','15/8'),('Spurs','Ipswich'):frac('8/15','31/10','9/2'),
+        ('Newcastle','Arsenal'):frac('19/4','16/5','8/15'),('Hull','Brighton'):frac('19/4','16/5','1/2'),
+        ('Liverpool','Man Utd'):frac('7/10','31/10','10/3'),('Brentford','Everton'):frac('1/1','5/2','5/2')}
+NOW = MW11                 # this week's prices
+PRIOR = [MW9, MW10]        # the two rounds before it
 CALIB = {}
 for w, mw in ((0.6, PRIOR[0]), (0.8, PRIOR[1]), (1.0, NOW)):
     for k, v in mw.items(): CALIB[k] = (v, w)
@@ -121,7 +128,7 @@ AVAIL = [t for t in TEAMS if t not in USED]
 # ---- results model (team performance) ----
 RESULTS = perf.load(sys.argv[3] if len(sys.argv) > 3 else 'results.csv')
 GP_SET = {'goal_w':0.3, 'half_life':120.0, 'ridge':2.0}   # chosen by backtest.py
-ASOF = date(2026, 11, 5)
+ASOF = date(2026, 11, 13)
 GP = perf.fit(RESULTS, TEAMS, ASOF, **GP_SET)
 PG = {}
 for (rd, t), (o, home, _) in FIX.items():
@@ -140,7 +147,7 @@ for w in np.arange(0, 1.0001, 0.05):
     sse = sum(np.sum((np.array(blended(_R0, _h0, _c0, a, b, w)) - p)**2) for (a,b),p in NOW.items())
     BLEND_CHECK.append((float(w), float(np.sqrt(sse/30))))
 BW = min(BLEND_CHECK, key=lambda x: x[1])[0]
-print('blend check (odds-model weight, rms error vs round-9 odds):',
+print('blend check (odds-model weight, rms error vs this week's odds):',
       [(round(w,2), round(e,4)) for w,e in BLEND_CHECK if abs(w*20 - round(w*20)) < 1e-6 and round(w*20) % 4 == 0], '-> weight', BW)
 
 def outcome(R, h, c, rd, t):
@@ -232,7 +239,7 @@ for t in AVAIL:
     grid.append({'team':t, 'cells':[{'round':rd, 'opp':FIX[(rd,t)][0], 'home':FIX[(rd,t)][1],
                                       'lose':L[(t,rd)]} for rd in ROUNDS]})
 out = {
-    'updated':'2026-11-05', 'round':CUR, 'lastRound':LAST, 'lives':LIVES, 'livesStart':3,
+    'updated':'2026-11-13', 'round':CUR, 'lastRound':LAST, 'lives':LIVES, 'livesStart':3,
     'entrants':104, 'used':USED, 'available':AVAIL, 'history':HISTORY,
     'rules':['3 lives; a loss costs one','Draws are free','Each team once per half-season (rounds 1–19)'],
     'thisWeek':[{**r,
@@ -255,12 +262,10 @@ out = {
                        for rd in ROUNDS] for t in TEAMS},
         'market':{t:list(outcome(R, h, c, CUR, t)) for t in TEAMS},
     },
-    'sources':[{'title':'Palace v Liverpool odds (Dimers)','url':'https://www.dimers.com/epl/predictions/2026_10_pal_lfc'},
-               {'title':'Round 10 odds (bets.co.za)','url':'https://www.bets.co.za/soccer/english-premier-league/english-premier-league-round-10-odds-20261103-0001/'},
+    'sources':[{'title':'Round 11 odds, bet365 (AceOdds)','url':'https://www.aceodds.com/football/premiership.html'},
                {'title':'openfootball 2026-27 fixtures','url':'https://github.com/openfootball/football.json'},
                {'title':'Opta preseason projection (SI)','url':'https://www.si.com/soccer/supercomputer-predicts-final-2026-27-premier-league-table-arsenal-perfect-start'},
-               {'title':'Round 9 results (SuperSport)','url':'https://supersport.com/football/tour/c0ca5665-d9d9-42dc-ad86-a7f48a4da2c6/results'},
-               {'title':'Aston Villa 1–1 Fulham (ESPN)','url':'https://www.espn.com/soccer/report/_/gameId/401879250'},
+               {'title':'Fulham 1–1 Newcastle','url':'https://azat.tv/en/fulham-1-1-newcastle-united-rodrigo-muniz-equaliser/'},
                {'title':'Season results and shots (Football-Data)','url':'https://www.football-data.co.uk/englandm.php'}],
 }
 json.dump(out, open(OUT,'w'), indent=1)
