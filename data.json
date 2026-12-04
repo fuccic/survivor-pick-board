@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29",
- "round": 13,
+ "updated": "2026-12-03",
+ "round": 14,
  "lastRound": 19,
  "lives": 1,
  "livesStart": 3,
@@ -17,14 +17,14 @@
   "Villa",
   "Fulham",
   "Brighton",
-  "Leeds"
+  "Leeds",
+  "Liverpool"
  ],
  "available": [
   "Bournemouth",
   "Palace",
   "Hull",
   "Ipswich",
-  "Liverpool",
   "Newcastle",
   "Forest",
   "Sunderland"
@@ -98,6 +98,15 @@
    "score": "3\u20130",
    "result": "W",
    "lives": 1
+  },
+  {
+   "round": 13,
+   "team": "Liverpool",
+   "opp": "Sunderland",
+   "home": true,
+   "score": "2\u20131",
+   "result": "W",
+   "lives": 1
   }
  ],
  "rules": [
@@ -107,458 +116,367 @@
  ],
  "thisWeek": [
   {
-   "team": "Liverpool",
-   "win": 0.6807817589576547,
-   "draw": 0.19543973941368076,
-   "lose": 0.1237785016286645,
-   "expRounds": 2.807275376075674,
-   "pEnd": 0.07583018514738693,
+   "team": "Bournemouth",
+   "win": 0.6756756756756757,
+   "draw": 0.1891891891891892,
+   "lose": 0.13513513513513511,
+   "expRounds": 2.2865472526559114,
+   "pEnd": 0.07732745340223968,
    "plan": [
-    {
-     "round": 13,
-     "team": "Liverpool",
-     "lose": 0.1237785016286645
-    },
     {
      "round": 14,
      "team": "Bournemouth",
-     "lose": 0.15385054470374981
+     "lose": 0.13513513513513511
     },
     {
      "round": 15,
-     "team": "Newcastle",
-     "lose": 0.3505804350581648
+     "team": "Forest",
+     "lose": 0.3344407677451291
     },
     {
      "round": 16,
-     "team": "Forest",
-     "lose": 0.2820049671528307
+     "team": "Sunderland",
+     "lose": 0.30691183264248306
     },
     {
      "round": 17,
      "team": "Ipswich",
-     "lose": 0.46447391077206285
+     "lose": 0.4538790308859072
     },
     {
      "round": 18,
-     "team": "Palace",
-     "lose": 0.45186625041266304
+     "team": "Newcastle",
+     "lose": 0.3028002833032404
     },
     {
      "round": 19,
-     "team": "Sunderland",
-     "lose": 0.25274789336168496
+     "team": "Hull",
+     "lose": 0.4909455914351879
     }
    ],
    "planCost": 0.0,
-   "opp": "Sunderland",
-   "home": true,
-   "date": "2026-12-02"
-  },
-  {
-   "team": "Forest",
-   "win": 0.492601948754962,
-   "draw": 0.26741248646697935,
-   "lose": 0.23998556477805846,
-   "expRounds": 2.520845767703894,
-   "pEnd": 0.08043929453721765,
-   "plan": [
-    {
-     "round": 13,
-     "team": "Forest",
-     "lose": 0.23998556477805846
-    },
-    {
-     "round": 14,
-     "team": "Newcastle",
-     "lose": 0.25522219786537853
-    },
-    {
-     "round": 15,
-     "team": "Liverpool",
-     "lose": 0.2163192955140062
-    },
-    {
-     "round": 16,
-     "team": "Bournemouth",
-     "lose": 0.17330328941979461
-    },
-    {
-     "round": 17,
-     "team": "Ipswich",
-     "lose": 0.46447391077206285
-    },
-    {
-     "round": 18,
-     "team": "Palace",
-     "lose": 0.45186625041266304
-    },
-    {
-     "round": 19,
-     "team": "Sunderland",
-     "lose": 0.25274789336168496
-    }
-   ],
-   "planCost": 0.2864296083717801,
    "opp": "Hull",
-   "home": false,
-   "date": "2026-12-02"
+   "home": true,
+   "date": "2026-12-05"
   },
   {
    "team": "Newcastle",
-   "win": 0.40698135660452206,
-   "draw": 0.24633082110273702,
-   "lose": 0.346687822292741,
-   "expRounds": 2.276487082780803,
-   "pEnd": 0.06822801728156747,
+   "win": 0.5546995377503853,
+   "draw": 0.2357473035439137,
+   "lose": 0.20955315870570107,
+   "expRounds": 2.2222597486957465,
+   "pEnd": 0.09788198880117249,
    "plan": [
     {
-     "round": 13,
-     "team": "Newcastle",
-     "lose": 0.346687822292741
-    },
-    {
      "round": 14,
-     "team": "Bournemouth",
-     "lose": 0.15385054470374981
+     "team": "Newcastle",
+     "lose": 0.20955315870570107
     },
     {
      "round": 15,
-     "team": "Liverpool",
-     "lose": 0.2163192955140062
+     "team": "Forest",
+     "lose": 0.3344407677451291
     },
     {
      "round": 16,
-     "team": "Forest",
-     "lose": 0.2820049671528307
+     "team": "Bournemouth",
+     "lose": 0.16803209631316454
     },
     {
      "round": 17,
      "team": "Ipswich",
-     "lose": 0.46447391077206285
+     "lose": 0.4538790308859072
     },
     {
      "round": 18,
      "team": "Palace",
-     "lose": 0.45186625041266304
+     "lose": 0.45144808974718537
     },
     {
      "round": 19,
      "team": "Sunderland",
-     "lose": 0.25274789336168496
+     "lose": 0.25349924988338474
     }
    ],
-   "planCost": 0.5307882932948709,
-   "opp": "Man Utd",
+   "planCost": 0.06428750396016492,
+   "opp": "Sunderland",
    "home": true,
-   "date": "2026-12-02"
+   "date": "2026-12-05"
   },
   {
-   "team": "Bournemouth",
-   "win": 0.38461538461538464,
-   "draw": 0.26373626373626374,
-   "lose": 0.3516483516483517,
-   "expRounds": 2.0662164799137237,
-   "pEnd": 0.05959807900453029,
+   "team": "Forest",
+   "win": 0.33972821742605913,
+   "draw": 0.2797761790567546,
+   "lose": 0.38049560351718625,
+   "expRounds": 1.7712218635215218,
+   "pEnd": 0.07873402707019306,
    "plan": [
     {
-     "round": 13,
-     "team": "Bournemouth",
-     "lose": 0.3516483516483517
-    },
-    {
      "round": 14,
-     "team": "Newcastle",
-     "lose": 0.25522219786537853
+     "team": "Forest",
+     "lose": 0.38049560351718625
     },
     {
      "round": 15,
-     "team": "Liverpool",
-     "lose": 0.2163192955140062
+     "team": "Newcastle",
+     "lose": 0.3169151270841033
     },
     {
      "round": 16,
-     "team": "Forest",
-     "lose": 0.2820049671528307
+     "team": "Bournemouth",
+     "lose": 0.16803209631316454
     },
     {
      "round": 17,
      "team": "Ipswich",
-     "lose": 0.46447391077206285
+     "lose": 0.4538790308859072
     },
     {
      "round": 18,
      "team": "Palace",
-     "lose": 0.45186625041266304
+     "lose": 0.45144808974718537
     },
     {
      "round": 19,
      "team": "Sunderland",
-     "lose": 0.25274789336168496
+     "lose": 0.25349924988338474
     }
    ],
-   "planCost": 0.7410588961619502,
+   "planCost": 0.5153253891343896,
    "opp": "Brighton",
    "home": true,
-   "date": "2026-12-02"
-  },
-  {
-   "team": "Ipswich",
-   "win": 0.31048387096774194,
-   "draw": 0.26612903225806456,
-   "lose": 0.4233870967741936,
-   "expRounds": 1.9902404312765791,
-   "pEnd": 0.05624585572409546,
-   "plan": [
-    {
-     "round": 13,
-     "team": "Ipswich",
-     "lose": 0.4233870967741936
-    },
-    {
-     "round": 14,
-     "team": "Bournemouth",
-     "lose": 0.15385054470374981
-    },
-    {
-     "round": 15,
-     "team": "Liverpool",
-     "lose": 0.2163192955140062
-    },
-    {
-     "round": 16,
-     "team": "Forest",
-     "lose": 0.2820049671528307
-    },
-    {
-     "round": 17,
-     "team": "Newcastle",
-     "lose": 0.4997987095741494
-    },
-    {
-     "round": 18,
-     "team": "Palace",
-     "lose": 0.45186625041266304
-    },
-    {
-     "round": 19,
-     "team": "Sunderland",
-     "lose": 0.25274789336168496
-    }
-   ],
-   "planCost": 0.8170349447990948,
-   "opp": "Coventry",
-   "home": false,
-   "date": "2026-12-02"
-  },
-  {
-   "team": "Hull",
-   "win": 0.23998556477805846,
-   "draw": 0.26741248646697935,
-   "lose": 0.492601948754962,
-   "expRounds": 1.7951921896038097,
-   "pEnd": 0.06459987540380041,
-   "plan": [
-    {
-     "round": 13,
-     "team": "Hull",
-     "lose": 0.492601948754962
-    },
-    {
-     "round": 14,
-     "team": "Bournemouth",
-     "lose": 0.15385054470374981
-    },
-    {
-     "round": 15,
-     "team": "Liverpool",
-     "lose": 0.2163192955140062
-    },
-    {
-     "round": 16,
-     "team": "Forest",
-     "lose": 0.2820049671528307
-    },
-    {
-     "round": 17,
-     "team": "Ipswich",
-     "lose": 0.46447391077206285
-    },
-    {
-     "round": 18,
-     "team": "Newcastle",
-     "lose": 0.33176775035257644
-    },
-    {
-     "round": 19,
-     "team": "Sunderland",
-     "lose": 0.25274789336168496
-    }
-   ],
-   "planCost": 1.0120831864718642,
-   "opp": "Forest",
-   "home": true,
-   "date": "2026-12-02"
-  },
-  {
-   "team": "Palace",
-   "win": 0.20614469772051536,
-   "draw": 0.21407333994053515,
-   "lose": 0.5797819623389495,
-   "expRounds": 1.4867462287028927,
-   "pEnd": 0.05350046735245284,
-   "plan": [
-    {
-     "round": 13,
-     "team": "Palace",
-     "lose": 0.5797819623389495
-    },
-    {
-     "round": 14,
-     "team": "Bournemouth",
-     "lose": 0.15385054470374981
-    },
-    {
-     "round": 15,
-     "team": "Liverpool",
-     "lose": 0.2163192955140062
-    },
-    {
-     "round": 16,
-     "team": "Forest",
-     "lose": 0.2820049671528307
-    },
-    {
-     "round": 17,
-     "team": "Ipswich",
-     "lose": 0.46447391077206285
-    },
-    {
-     "round": 18,
-     "team": "Newcastle",
-     "lose": 0.33176775035257644
-    },
-    {
-     "round": 19,
-     "team": "Sunderland",
-     "lose": 0.25274789336168496
-    }
-   ],
-   "planCost": 1.3205291473727812,
-   "opp": "Chelsea",
-   "home": false,
-   "date": "2026-12-02"
+   "date": "2026-12-05"
   },
   {
    "team": "Sunderland",
-   "win": 0.1237785016286645,
-   "draw": 0.19543973941368076,
-   "lose": 0.6807817589576547,
-   "expRounds": 1.0578464976635034,
-   "pEnd": 0.03283667457359385,
+   "win": 0.20955315870570107,
+   "draw": 0.2357473035439137,
+   "lose": 0.5546995377503853,
+   "expRounds": 1.2711141382026168,
+   "pEnd": 0.054551963337510556,
    "plan": [
     {
-     "round": 13,
-     "team": "Sunderland",
-     "lose": 0.6807817589576547
-    },
-    {
      "round": 14,
-     "team": "Newcastle",
-     "lose": 0.25522219786537853
+     "team": "Sunderland",
+     "lose": 0.5546995377503853
     },
     {
      "round": 15,
-     "team": "Liverpool",
-     "lose": 0.2163192955140062
+     "team": "Newcastle",
+     "lose": 0.3169151270841033
     },
     {
      "round": 16,
      "team": "Bournemouth",
-     "lose": 0.17330328941979461
+     "lose": 0.16803209631316454
     },
     {
      "round": 17,
      "team": "Ipswich",
-     "lose": 0.46447391077206285
+     "lose": 0.4538790308859072
     },
     {
      "round": 18,
      "team": "Palace",
-     "lose": 0.45186625041266304
+     "lose": 0.45144808974718537
     },
     {
      "round": 19,
      "team": "Forest",
-     "lose": 0.27373986721068744
+     "lose": 0.28043601932395557
     }
    ],
-   "planCost": 1.7494288784121705,
-   "opp": "Liverpool",
+   "planCost": 1.0154331144532946,
+   "opp": "Newcastle",
    "home": false,
-   "date": "2026-12-02"
+   "date": "2026-12-05"
+  },
+  {
+   "team": "Palace",
+   "win": 0.2007648183556405,
+   "draw": 0.2270554493307839,
+   "lose": 0.5721797323135756,
+   "expRounds": 1.236359512839949,
+   "pEnd": 0.06733346158354403,
+   "plan": [
+    {
+     "round": 14,
+     "team": "Palace",
+     "lose": 0.5721797323135756
+    },
+    {
+     "round": 15,
+     "team": "Forest",
+     "lose": 0.3344407677451291
+    },
+    {
+     "round": 16,
+     "team": "Bournemouth",
+     "lose": 0.16803209631316454
+    },
+    {
+     "round": 17,
+     "team": "Ipswich",
+     "lose": 0.4538790308859072
+    },
+    {
+     "round": 18,
+     "team": "Newcastle",
+     "lose": 0.3028002833032404
+    },
+    {
+     "round": 19,
+     "team": "Sunderland",
+     "lose": 0.25349924988338474
+    }
+   ],
+   "planCost": 1.0501877398159625,
+   "opp": "Villa",
+   "home": false,
+   "date": "2026-12-05"
+  },
+  {
+   "team": "Ipswich",
+   "win": 0.1509175568337442,
+   "draw": 0.1985757326759792,
+   "lose": 0.6505067104902768,
+   "expRounds": 0.989223625401466,
+   "pEnd": 0.04232417409500988,
+   "plan": [
+    {
+     "round": 14,
+     "team": "Ipswich",
+     "lose": 0.6505067104902768
+    },
+    {
+     "round": 15,
+     "team": "Newcastle",
+     "lose": 0.3169151270841033
+    },
+    {
+     "round": 16,
+     "team": "Bournemouth",
+     "lose": 0.16803209631316454
+    },
+    {
+     "round": 17,
+     "team": "Forest",
+     "lose": 0.47962019919366206
+    },
+    {
+     "round": 18,
+     "team": "Palace",
+     "lose": 0.45144808974718537
+    },
+    {
+     "round": 19,
+     "team": "Sunderland",
+     "lose": 0.25349924988338474
+    }
+   ],
+   "planCost": 1.2973236272544453,
+   "opp": "Leeds",
+   "home": false,
+   "date": "2026-12-05"
+  },
+  {
+   "team": "Hull",
+   "win": 0.13513513513513511,
+   "draw": 0.1891891891891892,
+   "lose": 0.6756756756756757,
+   "expRounds": 0.9372661697217,
+   "pEnd": 0.05104451818189015,
+   "plan": [
+    {
+     "round": 14,
+     "team": "Hull",
+     "lose": 0.6756756756756757
+    },
+    {
+     "round": 15,
+     "team": "Forest",
+     "lose": 0.3344407677451291
+    },
+    {
+     "round": 16,
+     "team": "Bournemouth",
+     "lose": 0.16803209631316454
+    },
+    {
+     "round": 17,
+     "team": "Ipswich",
+     "lose": 0.4538790308859072
+    },
+    {
+     "round": 18,
+     "team": "Newcastle",
+     "lose": 0.3028002833032404
+    },
+    {
+     "round": 19,
+     "team": "Sunderland",
+     "lose": 0.25349924988338474
+    }
+   ],
+   "planCost": 1.3492810829342115,
+   "opp": "Bournemouth",
+   "home": false,
+   "date": "2026-12-05"
   }
  ],
  "plan": [
-  {
-   "round": 13,
-   "team": "Liverpool",
-   "opp": "Sunderland",
-   "home": true,
-   "lose": 0.1237785016286645
-  },
   {
    "round": 14,
    "team": "Bournemouth",
    "opp": "Hull",
    "home": true,
-   "lose": 0.15385054470374981
+   "lose": 0.13513513513513511
   },
   {
    "round": 15,
-   "team": "Newcastle",
-   "opp": "Ipswich",
+   "team": "Forest",
+   "opp": "Sunderland",
    "home": false,
-   "lose": 0.3505804350581648
+   "lose": 0.3344407677451291
   },
   {
    "round": 16,
-   "team": "Forest",
-   "opp": "Everton",
+   "team": "Sunderland",
+   "opp": "Palace",
    "home": true,
-   "lose": 0.2820049671528307
+   "lose": 0.30691183264248306
   },
   {
    "round": 17,
    "team": "Ipswich",
    "opp": "Brentford",
    "home": true,
-   "lose": 0.46447391077206285
+   "lose": 0.4538790308859072
   },
   {
    "round": 18,
-   "team": "Palace",
-   "opp": "Bournemouth",
+   "team": "Newcastle",
+   "opp": "Forest",
    "home": true,
-   "lose": 0.45186625041266304
+   "lose": 0.3028002833032404
   },
   {
    "round": 19,
-   "team": "Sunderland",
-   "opp": "Hull",
-   "home": true,
-   "lose": 0.25274789336168496
+   "team": "Hull",
+   "opp": "Sunderland",
+   "home": false,
+   "lose": 0.4909455914351879
   }
  ],
  "skipped": [
-  "Hull"
+  "Palace"
  ],
  "survival": {
-  "expRounds": 2.807275376075674,
-  "pEnd": 0.07583018514738693,
+  "expRounds": 2.2865472526559114,
+  "pEnd": 0.07732745340223968,
   "livesLeft": {
-   "0": 0.9241698148526131,
-   "1": 0.0758301851473868
+   "0": 0.9226725465977603,
+   "1": 0.07732745340223965
   }
  },
  "grid": [
@@ -566,46 +484,40 @@
    "team": "Bournemouth",
    "cells": [
     {
-     "round": 13,
-     "opp": "Brighton",
-     "home": true,
-     "lose": 0.3516483516483517
-    },
-    {
      "round": 14,
      "opp": "Hull",
      "home": true,
-     "lose": 0.15385054470374981
+     "lose": 0.13513513513513511
     },
     {
      "round": 15,
      "opp": "Arsenal",
      "home": false,
-     "lose": 0.6055030843254106
+     "lose": 0.6140907116358436
     },
     {
      "round": 16,
      "opp": "Coventry",
      "home": true,
-     "lose": 0.17330328941979461
+     "lose": 0.16803209631316454
     },
     {
      "round": 17,
      "opp": "Spurs",
      "home": false,
-     "lose": 0.41484359429208606
+     "lose": 0.4311380262839117
     },
     {
      "round": 18,
      "opp": "Palace",
      "home": false,
-     "lose": 0.2898432821703413
+     "lose": 0.28839831387667264
     },
     {
      "round": 19,
      "opp": "Villa",
      "home": true,
-     "lose": 0.2735905722443119
+     "lose": 0.28165110308301056
     }
    ]
   },
@@ -613,46 +525,40 @@
    "team": "Palace",
    "cells": [
     {
-     "round": 13,
-     "opp": "Chelsea",
-     "home": false,
-     "lose": 0.5797819623389495
-    },
-    {
      "round": 14,
      "opp": "Villa",
      "home": false,
-     "lose": 0.551498752548419
+     "lose": 0.5721797323135756
     },
     {
      "round": 15,
      "opp": "Man Utd",
      "home": true,
-     "lose": 0.39859008183310696
+     "lose": 0.4359015550419941
     },
     {
      "round": 16,
      "opp": "Sunderland",
      "home": false,
-     "lose": 0.4302777287369337
+     "lose": 0.42788764908777244
     },
     {
      "round": 17,
      "opp": "Arsenal",
      "home": true,
-     "lose": 0.6290256528994134
+     "lose": 0.6331060608832714
     },
     {
      "round": 18,
      "opp": "Bournemouth",
      "home": true,
-     "lose": 0.45186625041266304
+     "lose": 0.45144808974718537
     },
     {
      "round": 19,
      "opp": "Brentford",
      "home": false,
-     "lose": 0.5745269445427739
+     "lose": 0.5657722604244079
     }
    ]
   },
@@ -660,46 +566,40 @@
    "team": "Hull",
    "cells": [
     {
-     "round": 13,
-     "opp": "Forest",
-     "home": true,
-     "lose": 0.492601948754962
-    },
-    {
      "round": 14,
      "opp": "Bournemouth",
      "home": false,
-     "lose": 0.6397955289465942
+     "lose": 0.6756756756756757
     },
     {
      "round": 15,
      "opp": "Spurs",
      "home": true,
-     "lose": 0.4943673570101546
+     "lose": 0.5128595801065684
     },
     {
      "round": 16,
      "opp": "Man City",
      "home": false,
-     "lose": 0.7331963638019041
+     "lose": 0.7628430620255593
     },
     {
      "round": 17,
      "opp": "Liverpool",
      "home": true,
-     "lose": 0.607888472199628
+     "lose": 0.6339074225103457
     },
     {
      "round": 18,
      "opp": "Leeds",
      "home": true,
-     "lose": 0.49589276741112265
+     "lose": 0.5219065266238495
     },
     {
      "round": 19,
      "opp": "Sunderland",
      "home": false,
-     "lose": 0.4872688144856586
+     "lose": 0.4909455914351879
     }
    ]
   },
@@ -707,93 +607,40 @@
    "team": "Ipswich",
    "cells": [
     {
-     "round": 13,
-     "opp": "Coventry",
-     "home": false,
-     "lose": 0.4233870967741936
-    },
-    {
      "round": 14,
      "opp": "Leeds",
      "home": false,
-     "lose": 0.5993279495335029
+     "lose": 0.6505067104902768
     },
     {
      "round": 15,
      "opp": "Newcastle",
      "home": true,
-     "lose": 0.3853890167365307
+     "lose": 0.4181379317442037
     },
     {
      "round": 16,
      "opp": "Brighton",
      "home": false,
-     "lose": 0.675114895134855
+     "lose": 0.6696918250404944
     },
     {
      "round": 17,
      "opp": "Brentford",
      "home": true,
-     "lose": 0.46447391077206285
+     "lose": 0.4538790308859072
     },
     {
      "round": 18,
      "opp": "Chelsea",
      "home": true,
-     "lose": 0.48461929621402744
+     "lose": 0.4664690877458568
     },
     {
      "round": 19,
      "opp": "Arsenal",
      "home": false,
-     "lose": 0.7627917346218555
-    }
-   ]
-  },
-  {
-   "team": "Liverpool",
-   "cells": [
-    {
-     "round": 13,
-     "opp": "Sunderland",
-     "home": true,
-     "lose": 0.1237785016286645
-    },
-    {
-     "round": 14,
-     "opp": "Chelsea",
-     "home": false,
-     "lose": 0.33858979996055727
-    },
-    {
-     "round": 15,
-     "opp": "Leeds",
-     "home": true,
-     "lose": 0.2163192955140062
-    },
-    {
-     "round": 16,
-     "opp": "Spurs",
-     "home": true,
-     "lose": 0.21568381605476136
-    },
-    {
-     "round": 17,
-     "opp": "Hull",
-     "home": false,
-     "lose": 0.17541842159340354
-    },
-    {
-     "round": 18,
-     "opp": "Villa",
-     "home": false,
-     "lose": 0.29978210141304995
-    },
-    {
-     "round": 19,
-     "opp": "Coventry",
-     "home": true,
-     "lose": 0.1222168811954188
+     "lose": 0.7756969302344827
     }
    ]
   },
@@ -801,46 +648,40 @@
    "team": "Newcastle",
    "cells": [
     {
-     "round": 13,
-     "opp": "Man Utd",
-     "home": true,
-     "lose": 0.346687822292741
-    },
-    {
      "round": 14,
      "opp": "Sunderland",
      "home": true,
-     "lose": 0.25522219786537853
+     "lose": 0.20955315870570107
     },
     {
      "round": 15,
      "opp": "Ipswich",
      "home": false,
-     "lose": 0.3505804350581648
+     "lose": 0.3169151270841033
     },
     {
      "round": 16,
      "opp": "Brentford",
      "home": false,
-     "lose": 0.5090537792891094
+     "lose": 0.4687390598130014
     },
     {
      "round": 17,
      "opp": "Man City",
      "home": true,
-     "lose": 0.4997987095741494
+     "lose": 0.493031929885276
     },
     {
      "round": 18,
      "opp": "Forest",
      "home": true,
-     "lose": 0.33176775035257644
+     "lose": 0.3028002833032404
     },
     {
      "round": 19,
      "opp": "Chelsea",
      "home": false,
-     "lose": 0.533940104937631
+     "lose": 0.48256248386735695
     }
    ]
   },
@@ -848,46 +689,40 @@
    "team": "Forest",
    "cells": [
     {
-     "round": 13,
-     "opp": "Hull",
-     "home": false,
-     "lose": 0.23998556477805846
-    },
-    {
      "round": 14,
      "opp": "Brighton",
      "home": true,
-     "lose": 0.415164277728523
+     "lose": 0.38049560351718625
     },
     {
      "round": 15,
      "opp": "Sunderland",
      "home": false,
-     "lose": 0.3353373297509632
+     "lose": 0.3344407677451291
     },
     {
      "round": 16,
      "opp": "Everton",
      "home": true,
-     "lose": 0.2820049671528307
+     "lose": 0.2802627520911501
     },
     {
      "round": 17,
      "opp": "Man Utd",
      "home": false,
-     "lose": 0.4371033773841544
+     "lose": 0.47962019919366206
     },
     {
      "round": 18,
      "opp": "Newcastle",
      "home": false,
-     "lose": 0.3948703999487621
+     "lose": 0.42944291914667554
     },
     {
      "round": 19,
      "opp": "Fulham",
      "home": true,
-     "lose": 0.27373986721068744
+     "lose": 0.28043601932395557
     }
    ]
   },
@@ -895,46 +730,40 @@
    "team": "Sunderland",
    "cells": [
     {
-     "round": 13,
-     "opp": "Liverpool",
-     "home": false,
-     "lose": 0.6807817589576547
-    },
-    {
      "round": 14,
      "opp": "Newcastle",
      "home": false,
-     "lose": 0.4875363056799808
+     "lose": 0.5546995377503853
     },
     {
      "round": 15,
      "opp": "Forest",
      "home": true,
-     "lose": 0.38589573556967194
+     "lose": 0.39202940401774866
     },
     {
      "round": 16,
      "opp": "Palace",
      "home": true,
-     "lose": 0.3055642789150539
+     "lose": 0.30691183264248306
     },
     {
      "round": 17,
      "opp": "Everton",
      "home": false,
-     "lose": 0.49347957338119286
+     "lose": 0.5070401792295969
     },
     {
      "round": 18,
      "opp": "Man Utd",
      "home": false,
-     "lose": 0.5310343035693339
+     "lose": 0.5809454898442589
     },
     {
      "round": 19,
      "opp": "Hull",
      "home": true,
-     "lose": 0.25274789336168496
+     "lose": 0.25349924988338474
     }
    ]
   }
@@ -942,92 +771,92 @@
  "ratings": [
   {
    "team": "Arsenal",
-   "r": 0.9994060698804108
+   "r": 0.9471763683079369
   },
   {
    "team": "Man City",
-   "r": 0.7222388213802987
+   "r": 0.756980315794345
   },
   {
    "team": "Liverpool",
-   "r": 0.6191101945832942
+   "r": 0.6813012227012172
   },
   {
    "team": "Brighton",
-   "r": 0.3863091675301498
-  },
-  {
-   "team": "Chelsea",
-   "r": 0.23581811426919738
-  },
-  {
-   "team": "Bournemouth",
-   "r": 0.11758828045023911
-  },
-  {
-   "team": "Spurs",
-   "r": 0.11316813320674905
+   "r": 0.33676964482297456
   },
   {
    "team": "Leeds",
-   "r": 0.10920934727134958
+   "r": 0.1981208826129623
   },
   {
-   "team": "Villa",
-   "r": 0.07097581069683916
+   "team": "Spurs",
+   "r": 0.14925289578712064
   },
   {
    "team": "Man Utd",
-   "r": 0.06874163925397538
+   "r": 0.13516067920566527
+  },
+  {
+   "team": "Bournemouth",
+   "r": 0.12792544507100265
+  },
+  {
+   "team": "Chelsea",
+   "r": 0.09323658994708288
+  },
+  {
+   "team": "Villa",
+   "r": 0.08156772679056287
   },
   {
    "team": "Brentford",
-   "r": 0.03216263107414642
-  },
-  {
-   "team": "Forest",
-   "r": -0.055595293150376875
+   "r": 0.03217697634766903
   },
   {
    "team": "Newcastle",
-   "r": -0.16136661184534853
+   "r": -0.0765198620517506
   },
   {
-   "team": "Everton",
-   "r": -0.18709978304485098
+   "team": "Forest",
+   "r": -0.0834246737459438
   },
   {
    "team": "Fulham",
-   "r": -0.2448507187976501
+   "r": -0.19922160951596943
+  },
+  {
+   "team": "Everton",
+   "r": -0.20163531000926624
   },
   {
    "team": "Palace",
-   "r": -0.4055536422195904
+   "r": -0.45410412162434854
   },
   {
    "team": "Sunderland",
-   "r": -0.48117440009160056
+   "r": -0.5069048862880707
   },
   {
    "team": "Ipswich",
-   "r": -0.5865542280120757
+   "r": -0.6118046857774544
   },
   {
    "team": "Coventry",
-   "r": -0.5870803235343564
+   "r": -0.6244777932164098
   },
   {
    "team": "Hull",
-   "r": -0.7654532442857713
+   "r": -0.7815758573253303
   }
  ],
  "model": {
-  "homeAdv": 0.26251331749567164,
-  "drawWidth": 0.5575723847374325,
-  "fitError": 0.016952454703413174,
+  "homeAdv": 0.27934298313346656,
+  "drawWidth": 0.5539883645152667,
+  "fitError": 0.015386025528102516,
   "calibMatches": 30,
-  "blend": 0.8,
-  "resultsMatches": 114,
+  "blend": 0.9,
+  "resultsMatches": 128,
   "resultsSettings": {
    "goal_w": 0.3,
    "half_life": 120.0,
@@ -1036,87 +865,87 @@
   "blendCheck": [
    [
     0.0,
-    0.07724523149333455
+    0.07343446878224527
    ],
    [
     0.05,
-    0.07282868442910756
+    0.07038407978010669
    ],
    [
     0.1,
-    0.0684477609110149
+    0.06737813987626656
    ],
    [
     0.15000000000000002,
-    0.06410976433141535
+    0.06442287129126202
    ],
    [
     0.2,
-    0.059824033651777506
+    0.061525576170944826
    ],
    [
     0.25,
-    0.0556026558084201
+    0.05869484020298896
    ],
    [
     0.30000000000000004,
-    0.05146146980383958
+    0.055940768454442374
    ],
    [
     0.35000000000000003,
-    0.04742148908073835
+    0.05327525175561456
    ],
    [
     0.4,
-    0.04351091345557934
+    0.05071225581164913
    ],
    [
     0.45,
-    0.039767936376991914
+    0.04826811468163658
    ],
    [
     0.5,
-    0.03624451887487641
+    0.0459617935449059
    ],
    [
     0.55,
-    0.03301103973066135
+    0.04381506136411242
    ],
    [
     0.6000000000000001,
-    0.030160894392715975
+    0.04185248265454239
    ],
    [
     0.65,
-    0.027812183802770035
+    0.040101104372424194
    ],
    [
     0.7000000000000001,
-    0.026100628268890307
+    0.038589692988656915
    ],
    [
     0.75,
-    0.025156614140693923
+    0.037347393531021504
    ],
    [
     0.8,
-    0.025067007895996703
+    0.036401768744040844
    ],
    [
     0.8500000000000001,
-    0.02584069940101071
+    0.03577635109062581
    ],
    [
     0.9,
-    0.02740466779674701
+    0.035488073948247274
    ],
    [
     0.9500000000000001,
-    0.029634053037138956
+    0.03554514106434609
    ],
    [
     1.0,
-    0.03239175192247403
+    0.035945907688410245
    ]
   ]
  },
@@ -1124,79 +953,83 @@
   "scenarios": [
    {
     "label": "Home advantage lower",
-    "pick": "Liverpool"
+    "pick": "Bournemouth"
    },
    {
     "label": "Home advantage higher",
-    "pick": "Liverpool"
+    "pick": "Bournemouth"
    },
    {
     "label": "Odds model only",
-    "pick": "Liverpool"
+    "pick": "Bournemouth"
    },
    {
     "label": "Results model only",
-    "pick": "Liverpool"
+    "pick": "Bournemouth"
    }
   ],
   "monteCarlo": [
    {
-    "team": "Liverpool",
-    "share": 1.0
+    "team": "Bournemouth",
+    "share": 0.9666666666666667
+   },
+   {
+    "team": "Newcastle",
+    "share": 0.03333333333333333
    }
   ],
   "runs": 60
  },
  "engine": {
-  "blend": 0.8,
+  "blend": 0.9,
   "goals": {
-   "mu": 0.1721724452064379,
-   "home": 0.23350340465910024,
+   "mu": 0.14955863732014735,
+   "home": 0.2567420548498213,
    "att": {
-    "Arsenal": 0.08517273296941343,
-    "Villa": -8.238959278508121e-05,
-    "Bournemouth": 0.124504114611108,
-    "Brentford": 0.18144773264467884,
-    "Brighton": 0.2552298282573522,
-    "Chelsea": 0.2195932002304945,
-    "Coventry": -0.09457387034387388,
-    "Palace": -0.052512314736494946,
-    "Everton": -0.06969636298770811,
-    "Fulham": -0.12149557870723968,
-    "Hull": -0.19266876732746885,
-    "Ipswich": -0.028556640796285913,
-    "Leeds": 0.003917953338911716,
-    "Liverpool": 0.13461150550873593,
-    "Man City": 0.13950258877402902,
-    "Man Utd": 0.017462775259002434,
-    "Newcastle": -0.11241784489234562,
-    "Forest": -0.1924830257931782,
-    "Sunderland": -0.24536680890136972,
-    "Spurs": -0.05161600315151882
+    "Arsenal": 0.12385077980883435,
+    "Villa": 0.019123250545700098,
+    "Bournemouth": 0.136245173541598,
+    "Brentford": 0.0858976994462315,
+    "Brighton": 0.20343280254294732,
+    "Chelsea": 0.22323233588830738,
+    "Coventry": -0.06521299481556243,
+    "Palace": -0.08661208716488596,
+    "Everton": -0.07025814283524709,
+    "Fulham": -0.11253481334524382,
+    "Hull": -0.12556692316979337,
+    "Ipswich": -0.0918428470063007,
+    "Leeds": -0.03621415628739735,
+    "Liverpool": 0.1563475316262092,
+    "Man City": 0.1652362101484437,
+    "Man Utd": 0.09296364223902724,
+    "Newcastle": -0.11941619059228786,
+    "Forest": -0.18256475588814253,
+    "Sunderland": -0.29052349372157776,
+    "Spurs": -0.02556924097107511
    },
    "def": {
-    "Arsenal": 0.34289078219529606,
-    "Villa": -0.1339578429365925,
-    "Bournemouth": 0.19063390947671321,
-    "Brentford": 0.1746023455115628,
-    "Brighton": 0.22236249079566517,
-    "Chelsea": -0.2075819840327868,
-    "Coventry": -0.19708403502018798,
-    "Palace": -0.37543627660065143,
-    "Everton": 0.024890035611889922,
-    "Fulham": 0.11115062938393931,
-    "Hull": -0.10617009413422165,
-    "Ipswich": -0.27133262458460694,
-    "Leeds": 0.15207709132510627,
-    "Liverpool": 0.21402156106326886,
-    "Man City": 0.023700829535379178,
-    "Man Utd": -0.36811961828603673,
-    "Newcastle": -0.14461741657698485,
-    "Forest": 0.12398297282574623,
-    "Sunderland": 0.03702399901582816,
-    "Spurs": 0.18699042106821653
+    "Arsenal": 0.2861023952281859,
+    "Villa": -0.10693478431173803,
+    "Bournemouth": 0.22698904058120548,
+    "Brentford": 0.04079661816030885,
+    "Brighton": 0.25982898317698555,
+    "Chelsea": -0.18079799141517514,
+    "Coventry": -0.15588595600854027,
+    "Palace": -0.401128058617212,
+    "Everton": 0.027114089948109644,
+    "Fulham": 0.06852689103437024,
+    "Hull": -0.1158063024067063,
+    "Ipswich": -0.29952750185437627,
+    "Leeds": 0.1661966818835992,
+    "Liverpool": 0.18904476404193912,
+    "Man City": 0.07130613448290753,
+    "Man Utd": -0.28190753097953836,
+    "Newcastle": -0.0940428126744723,
+    "Forest": 0.08652010826423787,
+    "Sunderland": -0.015466523386415082,
+    "Spurs": 0.22905797486253948
    },
-   "rho": -0.013238352740086792
+   "rho": -0.031907332336543644
   },
   "form": {
    "Arsenal": [
@@ -1205,20 +1038,6 @@
      "gf": 1,
      "ga": 0,
      "home": false,
-     "opp": "Forest"
-    },
-    {
-     "r": "W",
-     "gf": 2,
-     "ga": 0,
-     "home": true,
-     "opp": "Everton"
-    },
-    {
-     "r": "W",
-     "gf": 1,
-     "ga": 0,
-     "home": false,
      "opp": "Liverpool"
     },
     {
@@ -1234,16 +1053,23 @@
      "ga": 2,
      "home": false,
      "opp": "Newcastle"
-    }
-   ],
-   "Villa": [
+    },
     {
-     "r": "W",
+     "r": "D",
      "gf": 2,
-     "ga": 1,
+     "ga": 2,
      "home": true,
      "opp": "Man City"
     },
+    {
+     "r": "D",
+     "gf": 1,
+     "ga": 1,
+     "home": false,
+     "opp": "Brentford"
+    }
+   ],
+   "Villa": [
     {
      "r": "D",
      "gf": 1,
@@ -1271,6 +1097,13 @@
      "ga": 2,
      "home": false,
      "opp": "Ipswich"
+    },
+    {
+     "r": "W",
+     "gf": 2,
+     "ga": 1,
+     "home": true,
+     "opp": "Everton"
     }
    ],
    "Bournemouth": [
@@ -1279,20 +1112,6 @@
      "gf": 2,
      "ga": 0,
      "home": true,
-     "opp": "Sunderland"
-    },
-    {
-     "r": "W",
-     "gf": 3,
-     "ga": 0,
-     "home": false,
-     "opp": "Man Utd"
-    },
-    {
-     "r": "W",
-     "gf": 2,
-     "ga": 0,
-     "home": true,
      "opp": "Leeds"
     },
     {
@@ -1308,16 +1127,23 @@
      "ga": 0,
      "home": true,
      "opp": "Forest"
+    },
+    {
+     "r": "W",
+     "gf": 2,
+     "ga": 1,
+     "home": false,
+     "opp": "Fulham"
+    },
+    {
+     "r": "D",
+     "gf": 0,
+     "ga": 0,
+     "home": true,
+     "opp": "Brighton"
     }
    ],
    "Brentford": [
-    {
-     "r": "D",
-     "gf": 1,
-     "ga": 1,
-     "home": false,
-     "opp": "Hull"
-    },
     {
      "r": "W",
      "gf": 2,
@@ -1345,23 +1171,16 @@
      "ga": 0,
      "home": false,
      "opp": "Man Utd"
+    },
+    {
+     "r": "D",
+     "gf": 1,
+     "ga": 1,
+     "home": true,
+     "opp": "Arsenal"
     }
    ],
    "Brighton": [
-    {
-     "r": "W",
-     "gf": 5,
-     "ga": 0,
-     "home": true,
-     "opp": "Palace"
-    },
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 2,
-     "home": false,
-     "opp": "Liverpool"
-    },
     {
      "r": "W",
      "gf": 1,
@@ -1382,16 +1201,23 @@
      "ga": 2,
      "home": false,
      "opp": "Hull"
+    },
+    {
+     "r": "L",
+     "gf": 0,
+     "ga": 1,
+     "home": true,
+     "opp": "Newcastle"
+    },
+    {
+     "r": "D",
+     "gf": 0,
+     "ga": 0,
+     "home": false,
+     "opp": "Bournemouth"
     }
    ],
    "Chelsea": [
-    {
-     "r": "W",
-     "gf": 2,
-     "ga": 0,
-     "home": false,
-     "opp": "Everton"
-    },
     {
      "r": "L",
      "gf": 0,
@@ -1419,16 +1245,16 @@
      "ga": 4,
      "home": true,
      "opp": "Leeds"
+    },
+    {
+     "r": "W",
+     "gf": 2,
+     "ga": 1,
+     "home": true,
+     "opp": "Palace"
     }
    ],
    "Coventry": [
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 1,
-     "home": true,
-     "opp": "Fulham"
-    },
     {
      "r": "W",
      "gf": 3,
@@ -1456,23 +1282,16 @@
      "ga": 3,
      "home": false,
      "opp": "Leeds"
+    },
+    {
+     "r": "W",
+     "gf": 2,
+     "ga": 0,
+     "home": true,
+     "opp": "Ipswich"
     }
    ],
    "Palace": [
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 5,
-     "home": false,
-     "opp": "Brighton"
-    },
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 2,
-     "home": true,
-     "opp": "Newcastle"
-    },
     {
      "r": "L",
      "gf": 0,
@@ -1493,16 +1312,23 @@
      "ga": 3,
      "home": false,
      "opp": "Coventry"
+    },
+    {
+     "r": "L",
+     "gf": 2,
+     "ga": 3,
+     "home": true,
+     "opp": "Hull"
+    },
+    {
+     "r": "L",
+     "gf": 1,
+     "ga": 2,
+     "home": false,
+     "opp": "Chelsea"
     }
    ],
    "Everton": [
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 2,
-     "home": false,
-     "opp": "Arsenal"
-    },
     {
      "r": "W",
      "gf": 1,
@@ -1530,6 +1356,13 @@
      "ga": 1,
      "home": true,
      "opp": "Liverpool"
+    },
+    {
+     "r": "L",
+     "gf": 1,
+     "ga": 2,
+     "home": false,
+     "opp": "Villa"
     }
    ],
    "Fulham": [
@@ -1537,13 +1370,6 @@
      "r": "W",
      "gf": 1,
      "ga": 0,
-     "home": true,
-     "opp": "Hull"
-    },
-    {
-     "r": "W",
-     "gf": 1,
-     "ga": 0,
      "home": false,
      "opp": "Coventry"
     },
@@ -1567,23 +1393,16 @@
      "ga": 1,
      "home": false,
      "opp": "Man City"
+    },
+    {
+     "r": "L",
+     "gf": 1,
+     "ga": 2,
+     "home": true,
+     "opp": "Bournemouth"
     }
    ],
    "Hull": [
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 1,
-     "home": false,
-     "opp": "Fulham"
-    },
-    {
-     "r": "D",
-     "gf": 1,
-     "ga": 1,
-     "home": true,
-     "opp": "Brentford"
-    },
     {
      "r": "D",
      "gf": 2,
@@ -1604,16 +1423,23 @@
      "ga": 0,
      "home": true,
      "opp": "Brighton"
-    }
-   ],
-   "Ipswich": [
+    },
+    {
+     "r": "W",
+     "gf": 3,
+     "ga": 2,
+     "home": false,
+     "opp": "Palace"
+    },
     {
      "r": "D",
      "gf": 1,
      "ga": 1,
      "home": true,
      "opp": "Forest"
-    },
+    }
+   ],
+   "Ipswich": [
     {
      "r": "D",
      "gf": 2,
@@ -1641,16 +1467,16 @@
      "ga": 2,
      "home": true,
      "opp": "Villa"
+    },
+    {
+     "r": "L",
+     "gf": 0,
+     "ga": 2,
+     "home": false,
+     "opp": "Coventry"
     }
    ],
    "Leeds": [
-    {
-     "r": "D",
-     "gf": 0,
-     "ga": 0,
-     "home": false,
-     "opp": "Sunderland"
-    },
     {
      "r": "L",
      "gf": 0,
@@ -1678,16 +1504,16 @@
      "ga": 0,
      "home": true,
      "opp": "Coventry"
+    },
+    {
+     "r": "L",
+     "gf": 0,
+     "ga": 2,
+     "home": false,
+     "opp": "Man City"
     }
    ],
    "Liverpool": [
-    {
-     "r": "W",
-     "gf": 2,
-     "ga": 0,
-     "home": true,
-     "opp": "Brighton"
-    },
     {
      "r": "L",
      "gf": 0,
@@ -1715,23 +1541,16 @@
      "ga": 1,
      "home": false,
      "opp": "Everton"
+    },
+    {
+     "r": "W",
+     "gf": 2,
+     "ga": 1,
+     "home": true,
+     "opp": "Sunderland"
     }
    ],
    "Man City": [
-    {
-     "r": "W",
-     "gf": 3,
-     "ga": 2,
-     "home": true,
-     "opp": "Ipswich"
-    },
-    {
-     "r": "L",
-     "gf": 1,
-     "ga": 2,
-     "home": false,
-     "opp": "Villa"
-    },
     {
      "r": "L",
      "gf": 0,
@@ -1752,16 +1571,23 @@
      "ga": 1,
      "home": true,
      "opp": "Fulham"
+    },
+    {
+     "r": "D",
+     "gf": 2,
+     "ga": 2,
+     "home": false,
+     "opp": "Arsenal"
+    },
+    {
+     "r": "W",
+     "gf": 2,
+     "ga": 0,
+     "home": true,
+     "opp": "Leeds"
     }
    ],
    "Man Utd": [
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 3,
-     "home": true,
-     "opp": "Bournemouth"
-    },
     {
      "r": "L",
      "gf": 0,
@@ -1789,6 +1615,13 @@
      "ga": 4,
      "home": true,
      "opp": "Brentford"
+    },
+    {
+     "r": "L",
+     "gf": 1,
+     "ga": 2,
+     "home": false,
+     "opp": "Newcastle"
     }
    ],
    "Newcastle": [
@@ -1797,20 +1630,6 @@
      "gf": 0,
      "ga": 1,
      "home": true,
-     "opp": "Villa"
-    },
-    {
-     "r": "W",
-     "gf": 2,
-     "ga": 0,
-     "home": false,
-     "opp": "Palace"
-    },
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 1,
-     "home": true,
      "opp": "Everton"
     },
     {
@@ -1826,16 +1645,23 @@
      "ga": 2,
      "home": true,
      "opp": "Arsenal"
+    },
+    {
+     "r": "W",
+     "gf": 1,
+     "ga": 0,
+     "home": false,
+     "opp": "Brighton"
+    },
+    {
+     "r": "W",
+     "gf": 2,
+     "ga": 1,
+     "home": true,
+     "opp": "Man Utd"
     }
    ],
    "Forest": [
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 1,
-     "home": true,
-     "opp": "Arsenal"
-    },
     {
      "r": "D",
      "gf": 1,
@@ -1863,23 +1689,16 @@
      "ga": 2,
      "home": false,
      "opp": "Bournemouth"
-    }
-   ],
-   "Sunderland": [
-    {
-     "r": "L",
-     "gf": 0,
-     "ga": 2,
-     "home": false,
-     "opp": "Bournemouth"
     },
     {
      "r": "D",
-     "gf": 0,
-     "ga": 0,
-     "home": true,
-     "opp": "Leeds"
-    },
+     "gf": 1,
+     "ga": 1,
+     "home": false,
+     "opp": "Hull"
+    }
+   ],
+   "Sunderland": [
     {
      "r": "L",
      "gf": 1,
@@ -1900,16 +1719,23 @@
      "ga": 0,
      "home": false,
      "opp": "Villa"
+    },
+    {
+     "r": "L",
+     "gf": 0,
+     "ga": 2,
+     "home": true,
+     "opp": "Spurs"
+    },
+    {
+     "r": "L",
+     "gf": 1,
+     "ga": 2,
+     "home": false,
+     "opp": "Liverpool"
     }
    ],
    "Spurs": [
-    {
-     "r": "W",
-     "gf": 3,
-     "ga": 1,
-     "home": true,
-     "opp": "Coventry"
-    },
     {
      "r": "W",
      "gf": 2,
@@ -1937,10 +1763,17 @@
      "ga": 0,
      "home": true,
      "opp": "Ipswich"
+    },
+    {
+     "r": "W",
+     "gf": 2,
+     "ga": 0,
+     "home": false,
+     "opp": "Sunderland"
     }
    ]
   },
-  "round": 13,
+  "round": 14,
   "last": 19,
   "teams": [
    "Arsenal",
@@ -1964,41 +1797,35 @@
    "Sunderland",
    "Spurs"
   ],
-  "h": 0.26251331749567164,
-  "c": 0.5575723847374325,
+  "h": 0.27934298313346656,
+  "c": 0.5539883645152667,
   "homeShift": 0.12,
   "noise": 0.15,
   "runs": 60,
   "ratings": {
-   "Arsenal": 0.9994060698804108,
-   "Villa": 0.07097581069683916,
-   "Bournemouth": 0.11758828045023911,
-   "Brentford": 0.03216263107414642,
-   "Brighton": 0.3863091675301498,
-   "Chelsea": 0.23581811426919738,
-   "Coventry": -0.5870803235343564,
-   "Palace": -0.4055536422195904,
-   "Everton": -0.18709978304485098,
-   "Fulham": -0.2448507187976501,
-   "Hull": -0.7654532442857713,
-   "Ipswich": -0.5865542280120757,
-   "Leeds": 0.10920934727134958,
-   "Liverpool": 0.6191101945832942,
-   "Man City": 0.7222388213802987,
-   "Man Utd": 0.06874163925397538,
-   "Newcastle": -0.16136661184534853,
-   "Forest": -0.055595293150376875,
-   "Sunderland": -0.48117440009160056,
-   "Spurs": 0.11316813320674905
+   "Arsenal": 0.9471763683079369,
+   "Villa": 0.08156772679056287,
+   "Bournemouth": 0.12792544507100265,
+   "Brentford": 0.03217697634766903,
+   "Brighton": 0.33676964482297456,
+   "Chelsea": 0.09323658994708288,
+   "Coventry": -0.6244777932164098,
+   "Palace": -0.45410412162434854,
+   "Everton": -0.20163531000926624,
+   "Fulham": -0.19922160951596943,
+   "Hull": -0.7815758573253303,
+   "Ipswich": -0.6118046857774544,
+   "Leeds": 0.1981208826129623,
+   "Liverpool": 0.6813012227012172,
+   "Man City": 0.756980315794345,
+   "Man Utd": 0.13516067920566527,
+   "Newcastle": -0.0765198620517506,
+   "Forest": -0.0834246737459438,
+   "Sunderland": -0.5069048862880707,
+   "Spurs": 0.14925289578712064
   },
   "fixtures": {
    "Arsenal": [
-    {
-     "round": 13,
-     "opp": "Brentford",
-     "home": false,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Spurs",
@@ -2038,12 +1865,6 @@
    ],
    "Villa": [
     {
-     "round": 13,
-     "opp": "Everton",
-     "home": true,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Palace",
      "home": true,
@@ -2081,12 +1902,6 @@
     }
    ],
    "Bournemouth": [
-    {
-     "round": 13,
-     "opp": "Brighton",
-     "home": true,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Hull",
@@ -2126,12 +1941,6 @@
    ],
    "Brentford": [
     {
-     "round": 13,
-     "opp": "Arsenal",
-     "home": true,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Man City",
      "home": true,
@@ -2169,12 +1978,6 @@
     }
    ],
    "Brighton": [
-    {
-     "round": 13,
-     "opp": "Bournemouth",
-     "home": false,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Forest",
@@ -2214,12 +2017,6 @@
    ],
    "Chelsea": [
     {
-     "round": 13,
-     "opp": "Palace",
-     "home": true,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Liverpool",
      "home": true,
@@ -2257,12 +2054,6 @@
     }
    ],
    "Coventry": [
-    {
-     "round": 13,
-     "opp": "Ipswich",
-     "home": true,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Man Utd",
@@ -2302,12 +2093,6 @@
    ],
    "Palace": [
     {
-     "round": 13,
-     "opp": "Chelsea",
-     "home": false,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Villa",
      "home": false,
@@ -2345,12 +2130,6 @@
     }
    ],
    "Everton": [
-    {
-     "round": 13,
-     "opp": "Villa",
-     "home": false,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Fulham",
@@ -2390,12 +2169,6 @@
    ],
    "Fulham": [
     {
-     "round": 13,
-     "opp": "Spurs",
-     "home": false,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Everton",
      "home": false,
@@ -2433,12 +2206,6 @@
     }
    ],
    "Hull": [
-    {
-     "round": 13,
-     "opp": "Forest",
-     "home": true,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Bournemouth",
@@ -2478,12 +2245,6 @@
    ],
    "Ipswich": [
     {
-     "round": 13,
-     "opp": "Coventry",
-     "home": false,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Leeds",
      "home": false,
@@ -2521,12 +2282,6 @@
     }
    ],
    "Leeds": [
-    {
-     "round": 13,
-     "opp": "Man City",
-     "home": false,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Ipswich",
@@ -2566,12 +2321,6 @@
    ],
    "Liverpool": [
     {
-     "round": 13,
-     "opp": "Sunderland",
-     "home": true,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Chelsea",
      "home": false,
@@ -2609,12 +2358,6 @@
     }
    ],
    "Man City": [
-    {
-     "round": 13,
-     "opp": "Leeds",
-     "home": true,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Brentford",
@@ -2654,12 +2397,6 @@
    ],
    "Man Utd": [
     {
-     "round": 13,
-     "opp": "Newcastle",
-     "home": false,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Coventry",
      "home": true,
@@ -2697,12 +2434,6 @@
     }
    ],
    "Newcastle": [
-    {
-     "round": 13,
-     "opp": "Man Utd",
-     "home": true,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Sunderland",
@@ -2742,12 +2473,6 @@
    ],
    "Forest": [
     {
-     "round": 13,
-     "opp": "Hull",
-     "home": false,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Brighton",
      "home": true,
@@ -2786,12 +2511,6 @@
    ],
    "Sunderland": [
     {
-     "round": 13,
-     "opp": "Liverpool",
-     "home": false,
-     "date": "2026-12-02"
-    },
-    {
      "round": 14,
      "opp": "Newcastle",
      "home": false,
@@ -2829,12 +2548,6 @@
     }
    ],
    "Spurs": [
-    {
-     "round": 13,
-     "opp": "Fulham",
-     "home": true,
-     "date": "2026-12-02"
-    },
     {
      "round": 14,
      "opp": "Arsenal",
@@ -2875,110 +2588,110 @@
   },
   "market": {
    "Arsenal": [
-    0.5111393281773057,
-    0.26030243564585015,
-    0.22855823617684407
+    0.46646341463414637,
+    0.27439024390243905,
+    0.25914634146341464
    ],
    "Villa": [
-    0.48,
-    0.25999999999999995,
-    0.25999999999999995
+    0.5721797323135756,
+    0.2270554493307839,
+    0.2007648183556405
    ],
    "Bournemouth": [
-    0.38461538461538464,
-    0.26373626373626374,
-    0.3516483516483517
+    0.6756756756756757,
+    0.1891891891891892,
+    0.13513513513513511
    ],
    "Brentford": [
-    0.22855823617684407,
-    0.26030243564585015,
-    0.5111393281773057
+    0.2782732786300392,
+    0.2365322868355333,
+    0.48519443453442734
    ],
    "Brighton": [
-    0.3516483516483517,
-    0.26373626373626374,
-    0.38461538461538464
+    0.38049560351718625,
+    0.2797761790567546,
+    0.33972821742605913
    ],
    "Chelsea": [
-    0.5797819623389495,
-    0.21407333994053515,
-    0.20614469772051536
+    0.2781844802342606,
+    0.24890190336749632,
+    0.47291361639824303
    ],
    "Coventry": [
-    0.4233870967741936,
-    0.26612903225806456,
-    0.31048387096774194
+    0.15124332916997843,
+    0.2100601794027478,
+    0.6386964914272737
    ],
    "Palace": [
-    0.20614469772051536,
-    0.21407333994053515,
-    0.5797819623389495
+    0.2007648183556405,
+    0.2270554493307839,
+    0.5721797323135756
    ],
    "Everton": [
-    0.25999999999999995,
-    0.25999999999999995,
-    0.48
+    0.4048278591214879,
+    0.2882865057380293,
+    0.3068856351404828
    ],
    "Fulham": [
-    0.2322869955156951,
-    0.26547085201793724,
-    0.5022421524663677
+    0.3068856351404828,
+    0.2882865057380293,
+    0.4048278591214879
    ],
    "Hull": [
-    0.23998556477805846,
-    0.26741248646697935,
-    0.492601948754962
+    0.13513513513513511,
+    0.1891891891891892,
+    0.6756756756756757
    ],
    "Ipswich": [
-    0.31048387096774194,
-    0.26612903225806456,
-    0.4233870967741936
+    0.1509175568337442,
+    0.1985757326759792,
+    0.6505067104902768
    ],
    "Leeds": [
-    0.2072610294117647,
-    0.22748161764705885,
-    0.5652573529411765
+    0.6505067104902768,
+    0.1985757326759792,
+    0.1509175568337442
    ],
    "Liverpool": [
-    0.6807817589576547,
-    0.19543973941368076,
-    0.1237785016286645
+    0.47291361639824303,
+    0.24890190336749632,
+    0.2781844802342606
    ],
    "Man City": [
-    0.5652573529411765,
-    0.22748161764705885,
-    0.2072610294117647
+    0.48519443453442734,
+    0.2365322868355333,
+    0.2782732786300392
    ],
    "Man Utd": [
-    0.346687822292741,
-    0.24633082110273702,
-    0.40698135660452206
+    0.6386964914272737,
+    0.2100601794027478,
+    0.15124332916997843
    ],
    "Newcastle": [
-    0.40698135660452206,
-    0.24633082110273702,
-    0.346687822292741
+    0.5546995377503853,
+    0.2357473035439137,
+    0.20955315870570107
    ],
    "Forest": [
-    0.492601948754962,
-    0.26741248646697935,
-    0.23998556477805846
+    0.33972821742605913,
+    0.2797761790567546,
+    0.38049560351718625
    ],
    "Sunderland": [
-    0.1237785016286645,
-    0.19543973941368076,
-    0.6807817589576547
+    0.20955315870570107,
+    0.2357473035439137,
+    0.5546995377503853
    ],
    "Spurs": [
-    0.5022421524663677,
-    0.26547085201793724,
-    0.2322869955156951
+    0.25914634146341464,
+    0.27439024390243905,
+    0.46646341463414637
    ]
   }
  },
  "sources": [
   {
-   "title": "Round 13 odds, bet365 (AceOdds)",
+   "title": "Round 14 odds, bet365 (AceOdds)",
    "url": "https://www.aceodds.com/football/premiership.html"
   },
   {
@@ -2990,12 +2703,8 @@
    "url": "https://www.si.com/soccer/supercomputer-predicts-final-2026-27-premier-league-table-arsenal-perfect-start"
   },
   {
-   "title": "Leeds 3\u20130 Coventry (theScore)",
-   "url": "https://www.thescore.com/epl/event/98377"
-  },
-  {
-   "title": "Round 12 results (SuperSport)",
-   "url": "https://supersport.com/football/tour/c0ca5665-d9d9-42dc-ad86-a7f48a4da2c6/results"
+   "title": "Liverpool 2\u20131 Sunderland (Premier League)",
+   "url": "https://www.premierleague.com/en/news/4581407/sunliv-report"
   },
   {
    "title": "Season results and shots (Football-Data)",

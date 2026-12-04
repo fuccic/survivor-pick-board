@@ -29,9 +29,9 @@ ALIAS = {'Arsenal FC':'Arsenal','Aston Villa FC':'Villa','AFC Bournemouth':'Bour
          'Nottingham Forest FC':'Forest','Sunderland AFC':'Sunderland','Tottenham Hotspur FC':'Spurs'}
 
 # ---- pool state ----
-USED = ['Arsenal','Coventry','Man City','Chelsea','Everton','Man Utd','Spurs','Brentford','Villa','Fulham','Brighton','Leeds']
+USED = ['Arsenal','Coventry','Man City','Chelsea','Everton','Man Utd','Spurs','Brentford','Villa','Fulham','Brighton','Leeds','Liverpool']
 LIVES = 1
-CUR, LAST = 13, 19
+CUR, LAST = 14, 19
 HISTORY = [
     {'round':'1–5','team':'Arsenal, Coventry, Man City, Chelsea, Everton','result':'Coventry lost — 1 life gone','lives':2},
     {'round':6,'team':'Man Utd','opp':'Spurs','home':True,'score':'1–1','result':'D','lives':2},
@@ -41,6 +41,7 @@ HISTORY = [
     {'round':10,'team':'Fulham','opp':'Newcastle','home':True,'score':'1–1','result':'D','lives':2},
     {'round':11,'team':'Brighton','opp':'Hull','home':False,'score':'0–2','result':'L','lives':1},
     {'round':12,'team':'Leeds','opp':'Coventry','home':True,'score':'3–0','result':'W','lives':1},
+    {'round':13,'team':'Liverpool','opp':'Sunderland','home':True,'score':'2–1','result':'W','lives':1},
 ]
 
 # ---- prices ----
@@ -95,8 +96,14 @@ MW13 = {('Coventry','Ipswich'):frac('6/5','5/2','2/1'),('Chelsea','Palace'):frac
         ('Man City','Leeds'):frac('13/20','31/10','7/2'),('Villa','Everton'):frac('19/20','13/5','13/5'),
         ('Bournemouth','Brighton'):frac('7/5','5/2','13/8'),('Brentford','Arsenal'):frac('31/10','13/5','5/6'),
         ('Newcastle','Man Utd'):frac('13/10','14/5','17/10'),('Spurs','Fulham'):frac('17/20','5/2','3/1')}
-NOW = MW13                 # this week's prices
-PRIOR = [MW11, MW12]       # the two rounds before it
+# Round 14: bet365 via AceOdds (fractional), 3 Dec
+MW14 = {('Chelsea','Liverpool'):frac('12/5','14/5','1/1'),('Villa','Palace'):frac('2/3','16/5','15/4'),
+        ('Bournemouth','Hull'):frac('2/5','4/1','6/1'),('Leeds','Ipswich'):frac('9/20','15/4','21/4'),
+        ('Man Utd','Coventry'):frac('12/25','7/2','21/4'),('Forest','Brighton'):frac('9/5','12/5','3/2'),
+        ('Brentford','Man City'):frac('12/5','3/1','19/20'),('Everton','Fulham'):frac('27/20','23/10','21/10'),
+        ('Newcastle','Sunderland'):frac('7/10','3/1','7/2'),('Spurs','Arsenal'):frac('13/5','12/5','1/1')}
+NOW = MW14                 # this week's prices
+PRIOR = [MW12, MW13]       # the two rounds before it
 CALIB = {}
 for w, mw in ((0.6, PRIOR[0]), (0.8, PRIOR[1]), (1.0, NOW)):
     for k, v in mw.items(): CALIB[k] = (v, w)
@@ -142,7 +149,7 @@ AVAIL = [t for t in TEAMS if t not in USED]
 # ---- results model (team performance) ----
 RESULTS = perf.load(sys.argv[3] if len(sys.argv) > 3 else 'results.csv')
 GP_SET = {'goal_w':0.3, 'half_life':120.0, 'ridge':2.0}   # chosen by backtest.py
-ASOF = date(2026, 11, 29)
+ASOF = date(2026, 12, 3)
 GP = perf.fit(RESULTS, TEAMS, ASOF, **GP_SET)
 PG = {}
 for (rd, t), (o, home, _) in FIX.items():
@@ -253,7 +260,7 @@ for t in AVAIL:
     grid.append({'team':t, 'cells':[{'round':rd, 'opp':FIX[(rd,t)][0], 'home':FIX[(rd,t)][1],
                                       'lose':L[(t,rd)]} for rd in ROUNDS]})
 out = {
-    'updated':'2026-11-29', 'round':CUR, 'lastRound':LAST, 'lives':LIVES, 'livesStart':3,
+    'updated':'2026-12-03', 'round':CUR, 'lastRound':LAST, 'lives':LIVES, 'livesStart':3,
     'entrants':104, 'used':USED, 'available':AVAIL, 'history':HISTORY,
     'rules':['3 lives; a loss costs one','Draws are free','Each team once per half-season (rounds 1–19)'],
     'thisWeek':[{**r,
@@ -276,11 +283,10 @@ out = {
                        for rd in ROUNDS] for t in TEAMS},
         'market':{t:list(outcome(R, h, c, CUR, t)) for t in TEAMS},
     },
-    'sources':[{'title':'Round 13 odds, bet365 (AceOdds)','url':'https://www.aceodds.com/football/premiership.html'},
+    'sources':[{'title':'Round 14 odds, bet365 (AceOdds)','url':'https://www.aceodds.com/football/premiership.html'},
                {'title':'openfootball 2026-27 fixtures','url':'https://github.com/openfootball/football.json'},
                {'title':'Opta preseason projection (SI)','url':'https://www.si.com/soccer/supercomputer-predicts-final-2026-27-premier-league-table-arsenal-perfect-start'},
-               {'title':'Leeds 3–0 Coventry (theScore)','url':'https://www.thescore.com/epl/event/98377'},
-               {'title':'Round 12 results (SuperSport)','url':'https://supersport.com/football/tour/c0ca5665-d9d9-42dc-ad86-a7f48a4da2c6/results'},
+               {'title':'Liverpool 2–1 Sunderland (Premier League)','url':'https://www.premierleague.com/en/news/4581407/sunliv-report'},
                {'title':'Season results and shots (Football-Data)','url':'https://www.football-data.co.uk/englandm.php'}],
 }
 json.dump(out, open(OUT,'w'), indent=1)
